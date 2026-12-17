@@ -1,0 +1,225 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.main {
+  width: 90%;
+  height: 85vh;
+  margin: 5% auto;
+  background:
+    radial-gradient(circle at 20% 20%, #ffffff33 1px, transparent 2px),
+    radial-gradient(circle at 70% 60%, #ffffff33 1px, transparent 2px),
+    radial-gradient(circle at 40% 80%, #ffffff22 1px, transparent 2px),
+    #050507;
+  background-size: 100px 100px, 150px 150px, 120px 120px;
+  position: relative;
+  overflow: hidden;
+  color: white;
+  box-shadow: 0 20px 40px #0005;
+}
+
+/* Header */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 35px 13%;
+}
+
+.logo {
+  width: 55px;
+  height: 55px;
+  border: 2px solid white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 35px;
+}
+
+nav {
+  display: flex;
+  gap: 35px;
+}
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: white;
+}
+
+/* Main Content */
+
+.content {
+  position: absolute;
+  top: 38%;
+  width: 100%;
+  text-align: center;
+}
+
+.art {
+  position: absolute;
+  width: 330px;
+  height: 300px;
+  left: 50%;
+  top: -160px;
+  transform: translateX(-50%) rotate(-25deg);
+  border-radius: 45% 55% 60% 40%;
+  background:
+    radial-gradient(ellipse at 30% 30%, #e0e0e9, transparent 40%),
+    radial-gradient(ellipse at 70% 60%, #777b8c, transparent 45%),
+    linear-gradient(130deg, #c4c6d1, #555968, #aaaebe);
+  filter: blur(8px);
+  opacity: 0.8;
+  z-index: 0;
+}
+
+h1 {
+  position: relative;
+  font-size: clamp(35px, 7vw, 90px);
+  letter-spacing: 15px;
+  font-weight: 500;
+  z-index: 1;
+}
+
+.line {
+  width: 150px;
+  height: 2px;
+  background: #aaa;
+  margin: 25px auto;
+}
+
+.content p {
+  font-size: 19px;
+  letter-spacing: 4px;
+  color: #bbb;
+  font-weight: bold;
+}
+
+.join {
+  margin-top: 60px;
+  padding: 12px 65px;
+  border: 2px solid #aaa;
+  border-radius: 30px;
+  background: transparent;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.join:hover {
+  background: white;
+  color: black;
+}
+
+/* Arrows */
+
+.arrow {
+  position: absolute;
+  top: 43%;
+  width: 60px;
+  height: 60px;
+  border: 2px solid #555;
+  border-radius: 50%;
+  background: transparent;
+  color: #aaa;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.left {
+  left: 4%;
+}
+
+.right {
+  right: 4%;
+}
+
+.arrow:hover {
+  border-color: white;
+  color: white;
+}
+
+/* Bottom Dots */
+
+.dots {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 12px;
+}
+
+.dots span {
+  width: 7px;
+  height: 7px;
+  background: #555;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dots .active {
+  background: white;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+  .main {
+    width: 95%;
+    height: 85vh;
+  }
+
+  header {
+    padding: 25px 6%;
+  }
+
+  nav {
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 10px;
+  }
+
+  .logo {
+    width: 40px;
+    height: 40px;
+    font-size: 25px;
+  }
+
+  h1 {
+    letter-spacing: 5px;
+  }
+
+  .content p {
+    font-size: 12px;
+  }
+
+  .arrow {
+    width: 35px;
+    height: 35px;
+    font-size: 15px;
+  }
+
+  .join {
+    padding: 10px 35px;
+  }
+}
